@@ -1,0 +1,6 @@
+{
+  "name": "Aureva Healthcare – Multispeciality Clinics",
+  "description": "Aureva Healthcare – Multispeciality Clinics in Sector 117, Mohali (SAS Nagar) offering compassionate Obstetrics, Gynecology, and General Outpatient Care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
